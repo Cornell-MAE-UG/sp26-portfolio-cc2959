@@ -8,7 +8,7 @@ technologies: [Thermodynamics, Refrigeration]
 <style>
 main.container {
     width: 94% !important;
-    max-width: 1100px !important;
+    max-width: 750px !important;
     margin-left: auto;
     margin-right: auto;
 }
