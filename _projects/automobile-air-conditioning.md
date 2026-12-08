@@ -20,7 +20,7 @@ main h2 {
 }
 </style>
 
-## Project Overview
+<h2 style="margin-left: 0; padding-left: 0; text-indent: 0;">Project Overview</h2>
 
 The objective of this project is to redesign an automobile air-conditioning system using R-1234yf instead of R-134a while maintaining the same cooling capacity and evaporator and condenser temperatures. The performance of the two refrigerants is compared to determine what changes would be necessary for the conversion.
 
