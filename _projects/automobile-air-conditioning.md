@@ -12,6 +12,12 @@ main.container {
     margin-left: auto;
     margin-right: auto;
 }
+
+main h2 {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    text-indent: 0 !important;
+}
 </style>
 
 ## Project Overview
