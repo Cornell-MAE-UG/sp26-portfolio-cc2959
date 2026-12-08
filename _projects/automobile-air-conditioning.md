@@ -5,6 +5,15 @@ description: Conversion from R-134a to R-1234yf
 technologies: [Thermodynamics, Refrigeration]
 ---
 
+<style>
+main.container {
+    width: 94% !important;
+    max-width: 1100px !important;
+    margin-left: auto;
+    margin-right: auto;
+}
+</style>
+
 ## Project Overview
 
 The objective of this project is to redesign an automobile air-conditioning system using R-1234yf instead of R-134a while maintaining the same cooling capacity and evaporator and condenser temperatures. The performance of the two refrigerants is compared to determine what changes would be necessary for the conversion.
